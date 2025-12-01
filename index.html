@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Open Graph / Social Media Preview -->
+    <meta property="og:image" content="https://music.sunolicious.com/images/Sunolicious_Logo_NOAH.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://music.sunolicious.com/images/Sunolicious_Logo_NOAH.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOAH® | SUNOLICIOUS™ Music Licensing</title>
+    <meta name="description" content="Sync-ready music catalog for film, TV, games, and brand campaigns. 100% master and publishing controlled. One-stop clearance available.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Segoe UI', 'Arial', sans-serif;
+            background: linear-gradient(161deg, #090329 10%, #3d1a94 35%, #c742c2 65%, #3d1a94 85%, #090329 100%);
+            color: #E8E8E8;
+            line-height: 1.9;
+            overflow-x: hidden;
+            font-weight: 300;
+            letter-spacing: 0.3px;
+            min-height: 100vh;
+        }
+        
+        :root {
+            --accent: #C5B7A0;
+            --white: #FFFFFF;
+            --off-white: #E8E8E8;
+        }
+        
+        h1, h2, h3, h4 {
+            color: #ffffff !important;
+            font-weight: 200;
+        }
+        
+        p, li {
+            color: #ffffff !important;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 4rem;
+        }
+        
+        header {
+            text-align: center;
+            padding: 4rem 0 2rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .logo {
+            max-width: 350px;
+            width: 60%;
+            height: auto;
+            margin-bottom: 2rem;
+            opacity: 0.95;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            letter-spacing: 4px;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+        }
+        
+        .tagline {
+            font-size: 1rem;
+            color: #ffffff;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+        
+        .subheader {
+            font-size: 1.1rem;
+            color: #ffffff;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        
+        section {
+            padding: 4rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        section:last-of-type {
+            border-bottom: none;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            letter-spacing: 3px;
+            margin-bottom: 2rem;
+            text-align: center;
+            text-transform: uppercase;
+        }
+        
+        h3 {
+            font-size: 1.2rem;
+            letter-spacing: 2px;
+            margin-bottom: 1rem;
+        }
+        
+        /* Featured Tracks */
+        .tracks-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .track-card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            transition: all 0.3s ease;
+        }
+        
+        .track-card:hover {
+            background: rgba(255, 255, 255, 0.05);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+        
+        .track-title {
+            font-size: 1.1rem;
+            color: #ffffff;
+            margin-bottom: 0.5rem;
+            font-weight: 300;
+        }
+        
+        .track-mood {
+            font-size: 0.9rem;
+            color: var(--accent);
+            margin-bottom: 0.5rem;
+            font-style: italic;
+        }
+        
+        .track-use {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 1rem;
+        }
+        
+        .track-player {
+            width: 100%;
+            margin-top: 1rem;
+            padding: 2rem;
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        /* Catalog Request */
+        .cta-button {
+            display: inline-block;
+            padding: 1.2rem 3rem;
+            background: transparent;
+            color: #ffffff;
+            border: 2px solid #ffffff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-weight: 300;
+            transition: all 0.4s ease;
+            margin: 2rem auto;
+        }
+        
+        .cta-button:hover {
+            background: #ffffff;
+            color: #090329;
+        }
+        
+        .center {
+            text-align: center;
+        }
+        
+        /* About Section */
+        .about-text {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.05rem;
+            line-height: 2;
+            text-align: center;
+        }
+        
+        /* Rights List */
+        .rights-list {
+            max-width: 700px;
+            margin: 2rem auto;
+            list-style: none;
+        }
+        
+        .rights-list li {
+            padding: 1rem 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 1rem;
+            padding-left: 2rem;
+            position: relative;
+        }
+        
+        .rights-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent);
+            font-weight: bold;
+        }
+        
+        .rights-list li:last-child {
+            border-bottom: none;
+        }
+        
+        /* Contact */
+        .contact-info {
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        .contact-email {
+            display: inline-block;
+            font-size: 1.3rem;
+            color: #ffffff;
+            text-decoration: none;
+            margin: 1rem 0;
+            padding: 1rem 2rem;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .contact-email:hover {
+            border-color: #ffffff;
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 3rem 0 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+        }
+        
+        .back-link {
+            display: inline-block;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+            transition: opacity 0.3s ease;
+        }
+        
+        .back-link:hover {
+            opacity: 0.7;
+        }
+        
+        .copyright {
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.5);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 2rem;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.4rem;
+            }
+            
+            .tracks-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- HEADER -->
+    <header>
+        <div class="container">
+            <img src="images/Sunolicious_Logo_NOAH2.png" alt="NOAH SUNOLICIOUS Logo" class="logo">
+            <h1>Music Licensing</h1>
+            <p class="tagline">Human. Machine. Manifest.</p>
+            <p class="subheader">Licensing-ready catalog for film, TV, games, and brand campaigns.</p>
+        </div>
+    </header>
+
+    <!-- FEATURED TRACKS -->
+    <section id="featured">
+        <div class="container">
+            <h2>🎧 Featured Tracks (Sync-Ready)</h2>
+            
+            <div class="tracks-grid">
+                
+                <!-- Track 1 -->
+                <div class="track-card">
+                    <h3 class="track-title">Perfect Storm</h3>
+                    <p class="track-mood">Cinematic Electronic</p>
+                    <p class="track-use">Ideal for: Action trailers, sports highlights, tech campaigns</p>
+                    <div class="track-player">
+                        [Audio Player / Spotify Embed]
+                    </div>
+                </div>
+                
+                <!-- Track 2 -->
+                <div class="track-card">
+                    <h3 class="track-title">Midnight Reflection</h3>
+                    <p class="track-mood">Ambient / Ethereal</p>
+                    <p class="track-use">Ideal for: Drama scenes, luxury brands, contemplative moments</p>
+                    <div class="track-player">
+                        [Audio Player / Spotify Embed]
+                    </div>
+                </div>
+                
+                <!-- Track 3 -->
+                <div class="track-card">
+                    <h3 class="track-title">Electric Pulse</h3>
+                    <p class="track-mood">Upbeat Pop-Electronic</p>
+                    <p class="track-use">Ideal for: Fashion campaigns, lifestyle content, product launches</p>
+                    <div class="track-player">
+                        [Audio Player / Spotify Embed]
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- CATALOG REQUEST -->
+    <section id="catalog">
+        <div class="container center">
+            <h2>📁 Request Full Licensing Catalog</h2>
+            <p style="max-width: 600px; margin: 0 auto 2rem; font-size: 1rem;">Get access to our complete sync-ready catalog with detailed track information, mood boards, and licensing terms.</p>
+            <a href="#contact" class="cta-button">Request Catalog</a>
+            <p style="font-size: 0.9rem; color: rgba(255, 255, 255, 0.6); margin-top: 1rem;">Music supervisors and sync agents: we'll respond within 24 hours</p>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container">
+            <h2>🧠 About the Artist / Sound</h2>
+            <p class="about-text">
+                NOAH® is the creative engine behind Sunolicious™ — fusing human emotion and machine reflection into a cinematic, sync-ready sound. Each piece is written, produced, and mastered in-house, ensuring clean rights and seamless licensing. With a Billboard and Music Week charting history, NOAH® delivers professional-grade tracks purpose-built for visual media.
+            </p>
+        </div>
+    </section>
+
+    <!-- RIGHTS & LICENSING -->
+    <section id="rights">
+        <div class="container">
+            <h2>⚖️ Rights & Licensing Info</h2>
+            <ul class="rights-list">
+                <li>100% Master & Publishing controlled by artist</li>
+                <li>One-stop clearance available</li>
+                <li>Non-exclusive & exclusive sync terms offered</li>
+                <li>Instrumentals & stems available upon request</li>
+                <li>Quick turnaround on custom edits and versions</li>
+                <li>Cleared for worldwide use</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container">
+            <h2>📨 Get In Touch</h2>
+            <div class="contact-info">
+                <p style="margin-bottom: 1.5rem; font-size: 1rem;">For licensing inquiries, catalog requests, or custom projects:</p>
+                <a href="mailto:sunolicious@noahmusic.com" class="contact-email">sunolicious@noahmusic.com</a>
+                <p style="margin-top: 2rem; font-size: 0.9rem; color: rgba(255, 255, 255, 0.6);">
+                    Available for: Film & TV placements • Video games • Advertising campaigns • Brand content • Trailers
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <a href="https://music.sunolicious.com" class="back-link">← Back to Music</a>
+            <p class="copyright">© 2025 NOAH® / Sunolicious™ • All Rights Reserved</p>
+        </div>
+    </footer>
+    
+</body>
+</html>
